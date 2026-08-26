@@ -30,4 +30,4 @@ Ex-HARMAN (Intel) | Hyderabad, India
 
 ## Contact
 
-[LinkedIn](REPLACE_ME_LINKEDIN_URL) · [Email](mailto:REPLACE_ME_EMAIL)
+[Email](mailto:sravani81299@gmail.com)
